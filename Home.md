@@ -56,3 +56,4 @@ for a in range(minall,maxall+1):
 
 print(a,b,c,d,e,saveall)
 ```
+參考老師的執行結果
